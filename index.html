@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+            width: 320px;
+            transition: 0.5s;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        button {
+            background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .perfil {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            object-fit: cover;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .mensaje {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .user {
+            margin-top: 10px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <!-- FORMULARIO -->
+        <div id="formulario">
+            <h2>Crear Cuenta</h2>
+
+            <input type="email" placeholder="Correo" required>
+            <input type="password" placeholder="Contraseña" required>
+            <button onclick="iniciar()">Registrarse</button>
+        </div>
+
+        <!-- RESULTADO -->
+        <div id="resultado" class="hidden">
+            <img src="perfil.png" class="perfil">
+            <div class="mensaje">Felicidades, su sesión se inició correctamente ✅</div>
+            <div class="user">@kxrnn.xrs</div>
+        </div>
+
+    </div>
+
+    <script>
+        function iniciar() {
+            document.getElementById("formulario").classList.add("hidden");
+            document.getElementById("resultado").classList.remove("hidden");
+        }
+    </script>
+
+</body>
+
+</html>
